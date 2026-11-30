@@ -180,4 +180,6 @@ image:
 ## 🔗 참고 링크
 
 - [사가 프론티어 2 한글패치판 롬파일 다운로드](https://link-hub.net/538170/eOUl8S1QTTsE)
+- [사가 프론티어 2 영문판 롬파일 다운로드](https://terabox.com/s/1RUMAsdsW1f2tFZxjzFJH1g)
+- [사가 프론티어 2 일어판 롬파일 다운로드](https://1024terabox.com/s/1GO4MQ_Kha5fHsTtHCBfF3w)
 - [SaGa Frontier 2 — Wikipedia](https://en.wikipedia.org/wiki/SaGa_Frontier_2)
