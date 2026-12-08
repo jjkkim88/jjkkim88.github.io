@@ -181,4 +181,6 @@ PSP판의 풀 보이스와 새로 제작된 애니메이션 컷신은 원작에 
 ## 🔗 참고 링크
 
 - [스타오션 퍼스트 디파쳐 한글패치판 롬파일 다운로드](https://link-center.net/538170/DsIbpuO9ED0D)
+- [스타오션 퍼스트 디파쳐 일어판 롬파일 다운로드](https://1024terabox.com/s/1K6OAB1aLMISa_e3JRubKRg)
+- [스타오션 퍼스트 디파쳐 영어판 롬파일 다운로드](https://1024terabox.com/s/1MoFvK7JJ_iB9QoHW44vQEg)
 - [Star Ocean: First Departure — Wikipedia](https://en.wikipedia.org/wiki/Star_Ocean:_First_Departure)
