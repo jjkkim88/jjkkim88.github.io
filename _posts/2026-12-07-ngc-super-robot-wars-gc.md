@@ -2,7 +2,7 @@
 title: "(NGC) 슈퍼로봇대전 GC (スーパーロボット大戦GC)"
 description: "게임큐브 슈퍼로봇대전 GC 소개. 우주세기 0079년을 배경으로 한 오리지널 스토리, 부위 공격과 적 유닛 포획 시스템, 풀 폴리곤 전투 연출까지 시리즈 최초의 게임큐브 진출작을 정리합니다."
 published: true
-date: 2026-12-08
+date: 2026-12-07
 categories: [NGC]
 tags: [NGC, SRPG, 슈퍼로봇대전, 반프레스토, Banpresto, 시뮬레이션RPG]
 image:
